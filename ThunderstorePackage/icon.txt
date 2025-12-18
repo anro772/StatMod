@@ -1,4 +1,0 @@
-PLACEHOLDER: Replace this file with icon.png (256x256)
-
-Create a 256x256 PNG image for your mod icon and name it "icon.png"
-Remove this icon.txt file after creating the icon.png
