@@ -173,11 +173,10 @@ namespace StatModMod
 
             private static bool IsExcludedStat(EStat stat)
             {
-                // Exclude enemy-related stats, difficulty modifiers, and unused stats
+                // Exclude enemy-related stats and unused stats
                 switch (stat)
                 {
                     case EStat.Unused0:
-                    case EStat.Difficulty:
                     case EStat.EliteSpawnIncrease:
                     case EStat.EnemyAmountMultiplier:
                     case EStat.EnemySizeMultiplier:

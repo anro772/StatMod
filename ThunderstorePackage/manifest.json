@@ -1,6 +1,6 @@
 {
   "name": "StatMod",
-  "version_number": "1.0.2",
+  "version_number": "1.0.3",
   "website_url": "https://github.com/anro772/StatMod",
   "description": "Modify all 45 player stats with an easy-to-use color-coded GUI. Organized by category (Offensive, Defensive, Movement, Utility). Press F4 to open.",
   "dependencies": [
